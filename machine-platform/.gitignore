@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.venv/
+venv/
+
+# Node
+node_modules/
+frontend/node_modules/
+
+# Build outputs
+frontend/dist/
+backend/static/assets/
+
+# Runtime files
+*.log
+*.out
+*.err
+*.pid
+
+# Databases and backups
+*.db
+*.sqlite
+*.sqlite3
+*.db.bak*
+
+# Temp / cache
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+frontend/.vite/
+
+# Test/runtime generated text artifacts
+*_out.txt

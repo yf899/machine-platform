@@ -1,0 +1,1 @@
+@echo off ; echo cd /d C:\Users\fei.yang\CodeBuddy\20260320175629\machine-platform\frontend ; echo C:\Users\fei.yang\.workbuddy\binaries\node\versions\20.18.0.installing.76484.__extract_temp__\node-v20.18.0-win-x64\node.exe node_modules\vite\bin\vite.js build ; C:\Users\fei.yang\CodeBuddy\20260320175629\machine-platform\frontend\do_build.bat 
